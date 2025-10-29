@@ -1,0 +1,10 @@
+streamlit>=1.20.0
+requests>=2.28.0
+pillow>=9.0.0
+
+# Optional (only if you plan to run local generation; heavy, not recommended for most phones)
+diffusers>=0.22.0
+transformers>=4.30.0
+torch>=1.13.0   # WARNING: installing torch on Android is non-trivial; only if you know what you're doing
+accelerate>=0.20.0
+safetensors
